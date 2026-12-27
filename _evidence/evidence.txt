@@ -1,1 +1,14 @@
-Placeholder for any evidence you would like to supply.
+=== ETL Pipeline Output ===
+Loaded 10 users, 100 posts, and 100 enriched posts into etl_database.db
+
+=== SQL Analysis Outputs ===
+Query 1: [(2, 'Ervin Howell', 'Antonette', 225), (7, 'Kurtis Weissnat', 'Elwyn.Skiles', 218), (10, 'Clementina DuBuque', 'Moriah.Stanton', 215), (4, 'Patricia Lebsack', 'Karianne', 212), (1, 'Leanne Graham', 'Bret', 206)]
+Query 2: [(2, 'Ervin Howell', 'Antonette', 202.9), (7, 'Kurtis Weissnat', 'Elwyn.Skiles', 200.9), (10, 'Clementina DuBuque', 'Moriah.Stanton', 190.1), (4, 'Patricia Lebsack', 'Karianne', 217.4), (1, 'Leanne Graham', 'Bret', 198.3)]
+Query 3: [('Thursday', 62)]
+
+=== Unit Test Output ===
+test/test_api_client.py::test_fetch_json_returns_list PASSED
+test/test_load_to_bigquery.py::test_load_to_sqlite PASSED
+test/test_transform_data.py::test_transform_users_flattens_nested_fields PASSED
+test/test_transform_data.py::test_transform_posts_status_threshold PASSED
+test/test_transform_data.py::test_enrich_posts_merges_user_data PASSED
